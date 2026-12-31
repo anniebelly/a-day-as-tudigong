@@ -8,7 +8,7 @@
 
 <img src="img/w-101.jpg" width="100%" alt="土地公視角：螺鈿神域與廟門外的布袋戲">
 
-完整的作品檔案請開 [`index.html`](index.html)（下載後用瀏覽器開，`img` 資料夾要放在一起）。
+完整的作品檔案（線上版）：<https://anniebelly.github.io/a-day-as-tudigong/>
 
 <br>
 
@@ -18,6 +18,7 @@
 |---|---|
 | 作品 | 已完成，成果影片約 12 分鐘 |
 | 這個 repo | 作品檔案：現場、掃描過程、成果截圖、60 秒精華影片 |
+| 線上版 | <https://anniebelly.github.io/a-day-as-tudigong/> |
 | 不在這裡的 | Unreal 專案檔、掃描資料（每份約 600 MB）、完整影片與音軌 |
 | 最後更新 | 2026-12-31 |
 
