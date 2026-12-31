@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>土地公爺爺的一天｜作品檔案</title>
+<style>
+:root{--bg:#14110F;--card:#1E1A17;--line:#3A332C;--ink:#F1EADF;--mute:#A79C8D;--gold:#D9A441;--red:#C8402F}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.75;font-size:17px}
+img,video{display:block;width:100%;border-radius:10px;border:1px solid var(--line);background:#000}
+a{color:var(--gold)}
+nav{position:sticky;top:0;z-index:5;background:rgba(20,17,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;gap:22px;padding:12px 28px;font-size:14px;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--mute);text-decoration:none}
+nav a:hover{color:var(--gold)}
+.hero{position:relative;min-height:min(78vh,700px);display:flex;align-items:flex-end;background:#000 url(img/w-101.jpg) center/cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,15,.15) 30%,rgba(20,17,15,.96) 100%)}
+.hero .in{position:relative;z-index:1;max-width:1120px;margin:0 auto;width:100%;padding:0 28px 56px}
+.hero h1{font-size:clamp(40px,7vw,84px);font-weight:800;letter-spacing:.04em;line-height:1.15}
+.hero p{color:var(--mute);margin-top:14px;font-size:18px}
+.hero .tag{color:var(--gold);letter-spacing:.2em;font-size:14px;margin-bottom:14px}
+section{max-width:1120px;margin:0 auto;padding:76px 28px 0}
+h2{font-size:34px;font-weight:700;letter-spacing:.03em;margin-bottom:8px}
+h2 small{display:block;color:var(--gold);font-size:14px;letter-spacing:.2em;font-weight:600;margin-bottom:6px}
+h3{font-size:20px;font-weight:700;margin-bottom:4px}
+.lead{color:var(--mute);max-width:820px;margin-bottom:28px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+figure figcaption{font-size:14.5px;color:var(--mute);margin-top:8px;line-height:1.6}
+figure figcaption b{color:var(--ink);font-weight:600}
+.tall img{aspect-ratio:4/3;object-fit:cover}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px}
+.card p{color:var(--mute);font-size:15.5px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:26px}
+.steps .card{counter-increment:s}
+.steps .card::before{content:"0" counter(s);display:block;color:var(--gold);font-weight:800;font-size:26px;font-family:"Helvetica Neue",Arial,sans-serif;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--gold);font-weight:600;font-size:13.5px;letter-spacing:.1em}
+td:first-child{white-space:nowrap;font-weight:600}
+td.t{color:var(--mute);white-space:nowrap}
+.refs li{list-style:none;padding:10px 0;border-top:1px solid var(--line);font-size:15px;color:var(--mute);word-break:break-word}
+.refs li:first-child{border-top:0}
+.mt{margin-top:22px}
+footer{max-width:1120px;margin:80px auto 0;padding:26px 28px 60px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media (max-width:820px){.g2,.g3,.steps{grid-template-columns:1fr}table{font-size:14px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="in">
+    <div class="tag">UNREAL ENGINE ・ 3D GAUSSIAN SPLATTING ・ 第一人稱 VR 敘事</div>
+    <h1>土地公爺爺的一天</h1>
+    <p>吳又又、林耘安｜國立陽明交通大學 應用藝術研究所 碩一甲組｜「虛幻實境」期末作品，2026 年 12 月</p>
+  </div>
+</header>
+
+<nav>
+  <a href="#about">作品簡述</a><a href="#before">Before：現場</a><a href="#scan">掃描與重建</a><a href="#nacre">螺鈿神域</a><a href="#day">一天的故事</a><a href="#puppet">布袋戲</a><a href="#people">信眾與顯化</a><a href="#video">影片</a><a href="#refs">出處與致謝</a>
+</nav>
+
+<section id="about">
+  <h2><small>ABOUT</small>作品簡述</h2>
+  <p class="lead">《土地公爺爺的一天》以交大光明福德宮為場域。觀眾坐上神座，用土地公的眼睛往廟門外看，經歷從早晨到傍晚的一天：看一場布袋戲，聽信眾一個接一個許願，決定要回應誰，最後聽見還願的感謝。</p>
+  <div class="g3">
+    <div class="card"><h3>把祈願的關係反過來</h3><p>平常我們是「提出願望的人」。這件作品讓觀眾成為「聆聽願望的神明」，去注意每一句祈求背後的處境。</p></div>
+    <div class="card"><h3>願望、感恩與顯化</h3><p>在作品的設定裡，土地公更願意回應懂得感恩、珍惜祝福的人，而不是把幫助當成理所當然的索求。</p></div>
+    <div class="card"><h3>傳統工藝與表演</h3><p>用螺鈿工藝的語彙界定神的領域；與宣奇劇坊合作，把廟口布袋戲放進土地公看戲的段落。</p></div>
+  </div>
+</section>
+
+<section id="before">
+  <h2><small>BEFORE</small>現場：交大光明福德宮</h2>
+  <p class="lead">福德宮就在學校大門口，廟門正對著校門與馬路。我們先到現場踏查，站在神龕的位置往外看，確認「土地公每天看到的畫面」是什麼。</p>
+  <div class="g2 tall">
+    <figure><img src="img/before-altar.jpg" alt="從廟內往外看的供桌與龍柱"><figcaption><b>從廟內往外看。</b>供桌、香爐、兩根龍柱，再過去就是校門口的馬路。這個構圖後來成為作品的主視角。</figcaption></figure>
+    <figure><img src="img/before-street.jpg" alt="廟門外的街景"><figcaption><b>廟門外。</b>紅色鐵棚下看出去的日常：車子、外送機車、校園的草坡。</figcaption></figure>
+    <figure><img src="img/before-shrine.jpg" alt="神龕上方的黑色木雕與燈"><figcaption><b>神龕上方。</b>黑色的木雕藻井、龍形吊燈、兩側的宮燈與「福星拱照」。這些後來都保留掃描原貌。</figcaption></figure>
+    <figure><img src="img/before-ceiling.jpg" alt="拜亭的彩繪天花與紙幡"><figcaption><b>拜亭的天花。</b>彩繪樑枋、降龍圖與成排的紙幡。</figcaption></figure>
+    <figure><img src="img/before-shrine-side.jpg" alt="神龕側面"><figcaption><b>神龕側面。</b>白色磁磚牆與抽風扇，是後來被轉成螺鈿的牆面。</figcaption></figure>
+    <figure><img src="img/before-offering.jpg" alt="供桌上的仙草蜜"><figcaption><b>供品。</b>供桌上的六罐仙草蜜，背後是香爐。</figcaption></figure>
+  </div>
+  <figure class="mt"><video src="img/site-walk.mp4" controls muted loop playsinline preload="metadata"></video><figcaption><b>現場踏查影片（18 秒，無聲）。</b>校門口的街道，是土地公視角裡的「人的世界」。</figcaption></figure>
+</section>
+
+<section id="scan">
+  <h2><small>PROCESS</small>掃描與重建</h2>
+  <p class="lead">場景不是建模出來的，而是把真實的廟掃描進 Unreal Engine。</p>
+  <div class="steps">
+    <div class="card"><h3>現場拍攝</h3><p>用 Insta360 全景相機在廟內與校門口街道走一圈，拍下場景。</p></div>
+    <div class="card"><h3>訓練 3D Gaussian Splatting</h3><p>把影片抽成影格、算出相機位置，訓練成由上千萬個彩色點組成的場景（廟內與街道各約一千萬點）。</p></div>
+    <div class="card"><h3>匯入 Unreal Engine</h3><p>兩份掃描放進同一個關卡對齊，觀眾的位置固定在神像的眼睛。</p></div>
+    <div class="card"><h3>風格化與敘事</h3><p>螺鈿、五個時段的光線、布袋戲、信眾與聲音，都是在這個掃描場景上加進去的。</p></div>
+  </div>
+  <div class="g3">
+    <figure><img src="img/proc-02.jpg" alt="訓練開始時的模糊畫面"><figcaption><b>訓練剛開始。</b>只看得出一團顏色。</figcaption></figure>
+    <figure><img src="img/proc-04.jpg" alt="訓練中段"><figcaption><b>訓練到一成多。</b>屋簷和紅色樑柱開始成形。</figcaption></figure>
+    <figure><img src="img/proc-08.jpg" alt="訓練後段，匾額與牆面清楚"><figcaption><b>後段。</b>匾額、門框和牆面已經清楚。</figcaption></figure>
+  </div>
+  <figure class="mt"><img src="img/proc-09.jpg" alt="Unreal Engine 編輯器中的掃描場景與第一版螺鈿"><figcaption><b>Unreal Engine 編輯器。</b>掃描場景匯入後，第一次把牆面轉成螺鈿的測試。</figcaption></figure>
+</section>
+
+<section id="nacre">
+  <h2><small>WORLD</small>螺鈿：神與人之間的界線</h2>
+  <p class="lead">螺鈿是把貝殼磨成薄片、鑲嵌在器物表面的工藝，常見於漆器與供桌。我們把貝片的拼接與虹彩光澤，用在廟內的牆面、地面與供桌周邊：螺鈿覆蓋的範圍就是土地公的神域，廟外的馬路保留日常的樣子。</p>
+  <div class="g2">
+    <figure><img src="img/w-102.jpg" alt="廟內看神龕"><figcaption><b>廟內。</b>牆面、地板、供桌檯面轉成螺鈿；神龕、神像、雕刻、燈籠與供品保留掃描原貌，從螺鈿背景裡浮出來。</figcaption></figure>
+    <figure><img src="img/w-106.jpg" alt="廟埕的螺鈿浪"><figcaption><b>廟埕。</b>螺鈿像浪一樣往外延伸，越靠近馬路越淡，最後融進柏油路，沒有硬邊界。</figcaption></figure>
+    <figure><img src="img/w-107.jpg" alt="從街上回望福德宮"><figcaption><b>從街上回望。</b>廟的外觀保持寫實，只有廟內與廟埕是螺鈿。</figcaption></figure>
+    <figure><img src="img/w-34.jpg" alt="原物件與螺鈿牆"><figcaption><b>細節。</b>保留原貌的雕刻與彩繪，和背後的螺鈿牆形成對比。貝片之間是古銅色的描金線。</figcaption></figure>
+  </div>
+  <div class="card mt"><h3>怎麼做的</h3><p>螺鈿不是後製濾鏡，而是直接寫進每一個掃描點的顏色：先用位置和顏色把「要保留的物件」遮出來，其餘的牆面與地板依平面切成不規則的貝片，由原本的顏色推算出珍珠白、粉紫、青綠的虹彩，再沿著牆面轉折與磚縫畫出描金線。</p></div>
+</section>
+
+<section id="day">
+  <h2><small>STORY</small>一天的故事</h2>
+  <p class="lead">全片約 12 分鐘，分成五個時段，光線跟著時間走。</p>
+  <figure><img src="img/w-20a.jpg" alt="五個時段的光線對照，土地公視角"><figcaption><b>土地公視角的五個時段。</b>左到右：上午、中午、午後、夕陽、傍晚。</figcaption></figure>
+  <figure class="mt"><img src="img/w-20b.jpg" alt="五個時段的光線對照，街上"><figcaption><b>從街上看的五個時段。</b></figcaption></figure>
+  <table class="mt">
+    <tr><th>段落</th><th>時段</th><th>發生什麼</th><th>想讓觀眾感受到</th></tr>
+    <tr><td>開場</td><td class="t">上午</td><td>神座上的視角；布袋戲祈福的開場聲；零星信眾來拜。</td><td>建立「我是土地公」的身分。</td></tr>
+    <tr><td>看戲</td><td class="t">上午–中午</td><td>宣奇劇坊的伴仙儀式與主戲《大破桃花源》。精彩段落時畫面出現心跳般的脈動。</td><td>認識廟口布袋戲，也看見土地公親近、有生活感的一面。</td></tr>
+    <tr><td>願望潮</td><td class="t">中午</td><td>戲的音量降低，許多信眾的祈求聲交疊，人影來來去去。</td><td>願望的多樣，以及神明一次聆聽很多心聲的情景。</td></tr>
+    <tr><td>聆聽與祝福</td><td class="t">午後</td><td>土地公回應擔心母親的信眾；金光與漂浮的微塵出現。</td><td>祝福連結到人自己能採取的行動。</td></tr>
+    <tr><td>女孩求車位</td><td class="t">午後</td><td>戲台收場。女孩找不到車位，焦急地向土地公求助。</td><td>用日常的小困境呈現求助。</td></tr>
+    <tr><td>還願感恩潮</td><td class="t">夕陽</td><td>女孩停好車，留下感謝；還願的人潮出現。</td><td>接受幫助之後的回應。</td></tr>
+    <tr><td>結尾</td><td class="t">傍晚</td><td>人聲退去，土地公回座，結束這一天。</td><td>讓一天沉澱，把注意力交還給場域。</td></tr>
+  </table>
+</section>
+
+<section id="puppet">
+  <h2><small>PERFORMANCE</small>布袋戲：宣奇劇坊</h2>
+  <p class="lead">戲台立在兩根龍柱之間，面向神座。廟口的戲本來就是演給神明看的，所以觀眾在這裡坐的是最好的位置。</p>
+  <div class="g2">
+    <figure><img src="img/stage-cutout.jpg" alt="去背後的戲台"><figcaption><b>去背。</b>從實拍影片裡只留下戲台本體。</figcaption></figure>
+    <figure><img src="img/w-40.jpg" alt="戲台調色四步驟"><figcaption><b>調色四步驟。</b>原始影片 → 去背遮罩 → 去背後未調色（太亮、像貼上去的）→ 調色後。</figcaption></figure>
+    <figure><img src="img/w-41.jpg" alt="調色後的戲台放進場景"><figcaption><b>放進場景。</b>把戲台的亮度壓低、色溫調暖，讓它像是站在廟的光線裡。</figcaption></figure>
+    <figure><img src="img/w-43.jpg" alt="戲台淡出"><figcaption><b>收場。</b>戲結束後，戲台化成細碎的顆粒消失，露出後面的街道。</figcaption></figure>
+  </div>
+  <figure class="mt"><img src="img/w-27.jpg" alt="看戲時的流動螺鈿"><figcaption><b>看到精彩處。</b>螺鈿從神龕向外一波一波脈動，像土地公的心跳。這是動態效果，請看影片。</figcaption></figure>
+</section>
+
+<section id="people">
+  <h2><small>WISHES</small>信眾與顯化</h2>
+  <div class="g2">
+    <figure><img src="img/w-52.jpg" alt="土地公視角看信眾"><figcaption><b>信眾。</b>站在外供桌前，面向神明。他們沒有清楚的臉，是一團聚合起來的人影。</figcaption></figure>
+    <figure><img src="img/w-54.jpg" alt="信眾出現中"><figcaption><b>出現與離開。</b>人影出現時是散開的碎片，慢慢聚成人形；離開時再散掉。</figcaption></figure>
+    <figure><img src="img/w-26.jpg" alt="金色顯化"><figcaption><b>顯化。</b>土地公決定回應時，高光轉成金色，一道道光束從門外照進廟內，空氣裡有金色微塵。全片出現三次。</figcaption></figure>
+    <figure><img src="img/w-53.jpg" alt="還願人潮"><figcaption><b>還願。</b>傍晚前，很多人短暫來去，帶來感謝。</figcaption></figure>
+  </div>
+</section>
+
+<section id="video">
+  <h2><small>VIDEO</small>成果影片</h2>
+  <p class="lead">60 秒精華，無聲。完整版約 12 分鐘，含旁白、信眾的聲音與布袋戲的現場音。</p>
+  <video src="img/highlight.mp4" controls muted loop playsinline preload="metadata" poster="img/w-101.jpg"></video>
+</section>
+
+<section id="refs">
+  <h2><small>CREDITS</small>出處與致謝</h2>
+  <div class="g2">
+    <div class="card">
+      <h3>創作與分工</h3>
+      <p>創作者：吳又又、林耘安（共同創作）。</p>
+      <h3 class="mt">合作與感謝</h3>
+      <p>交大光明福德宮（拍攝場域）<br>宣奇劇坊（布袋戲演出：伴仙儀式、主戲《大破桃花源》；演出內容屬宣奇劇坊）<br>謝啟民老師</p>
+      <h3 class="mt">工具與 AI 使用聲明</h3>
+      <p>Insta360（現場拍攝）、3D Gaussian Splatting（場景重建）、Unreal Engine（場景、敘事與算圖）。製作過程使用 Claude 與 ChatGPT 協助程式撰寫與技術問題，創作概念、劇本與美術判斷由創作者決定。</p>
+      <h3 class="mt">關於研究引用</h3>
+      <p>下列心理學研究是我們塑造土地公角色的參考，說明的是人的心理與行為。神明的回應屬於作品的創作設定；願望沒有實現，也不能據此判定一個人不夠感恩。</p>
+    </div>
+    <div class="card">
+      <h3>參考資料</h3>
+      <ul class="refs">
+        <li>Bartlett, M. Y., &amp; DeSteno, D. (2006). Gratitude and prosocial behavior: Helping when it costs you. <i>Psychological Science, 17</i>(4), 319–325. https://doi.org/10.1111/j.1467-9280.2006.01705.x</li>
+        <li>Grant, A. M., &amp; Gino, F. (2010). A little thanks goes a long way: Explaining why gratitude expressions motivate prosocial behavior. <i>Journal of Personality and Social Psychology, 98</i>(6), 946–955. https://doi.org/10.1037/a0017935</li>
+        <li>Oettingen, G., Pak, H., &amp; Schnetter, K. (2001). Self-regulation of goal setting: Turning free fantasies about the future into binding goals. <i>Journal of Personality and Social Psychology, 80</i>(5), 736–753. https://doi.org/10.1037/0022-3514.80.5.736</li>
+        <li>國史館臺灣文獻館（無日期）。〈螺鈿〉。https://www.th.gov.tw/Epaper_Content/237/9010/</li>
+        <li>Kerbl, B., Kopanas, G., Leimkühler, T., &amp; Drettakis, G. (2023). 3D Gaussian Splatting for real-time radiance field rendering. <i>ACM Transactions on Graphics, 42</i>(4), Article 139. https://doi.org/10.1145/3592433</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card mt"><h3>未來發展</h3><p>希望加入許願互動：讓觀眾用文字或語音留下自己的願望，並想一想「這個願望為什麼對我重要？」「我願意為它採取什麼行動？」「如果得到幫助，我會如何表達感謝？」</p></div>
+</section>
+
+<footer>© 2026 吳又又、林耘安。照片與影像為創作者拍攝與製作；布袋戲演出內容屬宣奇劇坊。未經同意請勿轉載。</footer>
+
+</body>
+</html>
